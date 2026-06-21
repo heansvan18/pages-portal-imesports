@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>im电竞 · 日常查询与延伸阅读</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans SC", sans-serif;
+            background: linear-gradient(135deg, #fce6cd 0%, #f5d6b3 40%, #efcdb0 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem 1rem 3rem;
+            color: #2e241e;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 880px;
+            width: 100%;
+        }
+
+        /* 白色内容卡片 — 圆润、有呼吸感 */
+        .card {
+            background: #fffef9;
+            border-radius: 36px;
+            padding: 2.4rem 2.8rem;
+            box-shadow: 0 8px 28px rgba(160, 100, 60, 0.12);
+            margin-bottom: 1.8rem;
+            transition: box-shadow 0.2s;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 1.6rem 1.2rem;
+                border-radius: 28px;
+            }
+        }
+
+        /* Hero 区域 — 暖调大标题 */
+        .hero {
+            text-align: center;
+            margin-bottom: 0.8rem;
+        }
+
+        .hero h1 {
+            font-size: 2.6rem;
+            font-weight: 550;
+            letter-spacing: 0.02em;
+            background: linear-gradient(to right, #754e2e, #9b6b44);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 0.6rem;
+        }
+
+        .hero .sub {
+            font-size: 1.1rem;
+            color: #6b4c35;
+            max-width: 560px;
+            margin: 0 auto;
+            font-weight: 400;
+        }
+
+        /* 圆角按钮感链接 */
+        a {
+            text-decoration: none;
+            padding: 0.2rem 1rem;
+            background: #fff5eb;
+            border-radius: 40px;
+            color: #794f30;
+            font-weight: 500;
+            border: 1px solid #e5cdb8;
+            transition: background 0.2s, border-color 0.2s;
+            display: inline-block;
+            line-height: 1.5;
+            box-shadow: 0 2px 4px rgba(160, 100, 60, 0.06);
+        }
+
+        a:hover {
+            background: #fce7d8;
+            border-color: #be9a7c;
+        }
+
+        /* 内嵌句子中的链接（去掉多余外边距） */
+        .inline-link {
+            padding: 0.1rem 0.8rem;
+            margin: 0 0.15rem;
+        }
+
+        /* 标题装饰 */
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 520;
+            color: #4d3321;
+            border-left: 5px solid #d9b18f;
+            padding-left: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 480;
+            color: #5d3f2b;
+            margin: 1.2rem 0 0.6rem;
+        }
+
+        .faq-item {
+            margin-bottom: 1rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 1px solid #f0e2d6;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .faq-q {
+            font-weight: 520;
+            color: #5a3f2b;
+            margin-bottom: 0.2rem;
+        }
+
+        .faq-a {
+            color: #3c2d22;
+            font-size: 0.98rem;
+        }
+
+        .bottom-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem 1.2rem;
+            justify-content: center;
+            margin-top: 0.6rem;
+        }
+
+        .bottom-links a {
+            background: transparent;
+            border: 1px solid #dac2b0;
+            padding: 0.3rem 1.2rem;
+        }
+
+        .bottom-links a:hover {
+            background: #faeade;
+        }
+
+        .footnote {
+            margin-top: 2.4rem;
+            font-size: 0.9rem;
+            text-align: center;
+            color: #6b5543;
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #dcc8b6, transparent);
+            margin: 1.4rem 0;
+        }
+
+        ul {
+            padding-left: 1.4rem;
+            color: #3c2c1f;
+        }
+
+        li {
+            margin-bottom: 0.4rem;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <!-- Hero 区 -->
+    <div class="card hero">
+        <h1>日常查询 · 对照 · 延伸</h1>
+        <div class="sub">
+            从平台界面到赛事回溯，把每一次浏览变成有线索的阅读。
+        </div>
+        <div style="margin-top: 1.2rem;">
+            <a href="https://portal-imesports.com" class="inline-link">im电竞</a>
+            <span style="color: #6b4c35; margin-left: 0.6rem; font-size: 0.95rem;">—— 一个可以反复翻阅的信息节点</span>
+        </div>
+    </div>
+
+    <!-- 优势区：对照与场景 -->
+    <div class="card">
+        <h2>对照 · 场景 · 随手看</h2>
+        <p style="margin-bottom: 0.8rem;">
+            用 <a href="https://portal-imesports.com" class="inline-link">im电竞</a> 的页面做日常信息比对，不是非要完成什么任务。
+            比如同时开着几个比赛窗口，在播报与数据之间来回切换；又或者只是想在午休前扫一眼最新的战况列表，把结果和印象对应一下。
+        </p>
+        <p style="margin-bottom: 0.8rem;">
+            很多界面设计得越来越像阅读器——左栏是队伍动态，中间是实时走马灯，右侧挂着积分走势。习惯之后，你会把这个组合当成一个信息背景音，偶尔聚焦，偶尔放着。
+        </p>
+        <p>
+            我觉得最舒服的用法是：不抱着“必须看懂每一条”的心态，而是带着“翻翻看今天有什么变化”的节奏去使用。信息密度高，反而适合零碎时间。
+        </p>
+    </div>
+
+    <!-- 说明区：延伸阅读的视角 -->
+    <div class="card">
+        <h2>说明 · 延伸阅读</h2>
+        <p>
+            很多人把 <a href="https://portal-imesports.com" class="inline-link">im电竞</a> 当作一个查询工具来用——查选手 ID、查最近交手记录、查某个英雄在特定版本的出场率。但换个角度，它也可以成为“阅读材料”：用数据讲叙事。
+        </p>
+        <p style="margin-top: 0.8rem;">
+            比如用一个下午的时间，把同一支队伍过去三个月的比赛列表排开，看他们的阵容变化和地图胜率曲线，能读出比集锦更细腻的调整逻辑。如果你对战术板或者 BP 顺序感兴趣，把几场关键局的禁用列表并排放，会发现很多隐藏的针对思路。
+        </p>
+        <p style="margin-top: 0.8rem;">
+            所以这里说的“延伸阅读”，不是指跳转到另一篇文章，而是指在同一组信息里，换个顺序、换个对照物，让原本平面的数据产生层次。
+        </p>
+    </div>
+
+    <!-- FAQ 摘要：克制、不夸大 -->
+    <div class="card">
+        <h2>常见疑问 · 短摘要</h2>
+
+        <div class="faq-item">
+            <div class="faq-q">Q：我每次打开页面都要重新加载所有数据吗？</div>
+            <div class="faq-a">大多数内容基于动态请求，但常用板块（如当前热门赛事）会有短时缓存。刷新后一般能快速看到更新，不必反复清缓存。</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Q：页面上的时间显示是本地时间还是服务器时间？</div>
+            <div class="faq-a">默认使用协调世界时 (UTC)，在个人偏好里可以切换为本地时区。很多经常跨区查看的人会保留 UTC，避免混淆赛程。</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Q：我可以只关注特定游戏的数据吗？</div>
+            <div class="faq-a">主导航左上角有筛选器，点选你关注的项目后，大部分板块会优先展示相关内容。筛选条件会保留在会话里，下次打开还在。</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Q：手机浏览器上布局会变吗？</div>
+            <div class="faq-a">页面会自适应，但表格和详细数据建议在横屏或平板尺寸下查看。竖屏模式下主要展示摘要卡片和关键数字。</div>
+        </div>
+    </div>
+
+    <!-- 底部链接：延伸出口 -->
+    <div class="card" style="text-align: center;">
+        <h3 style="border-left: none; padding-left: 0; text-align: center;">一些可以延伸的方向</h3>
+        <div class="bottom-links">
+            <a href="https://portal-imesports.com">im电竞</a>
+            <a href="https://portal-imesports.com" style="background: #faeade;">im电竞</a>
+            <a href="https://portal-imesports.com" style="background: #faeade;">im电竞</a>
+            <a href="https://portal-imesports.com" style="background: #faeade;">im电竞</a>
+        </div>
+        <div style="margin-top: 1rem; font-size: 0.9rem; color: #6b5543;">
+            所有链接指向同一个信息台，方便你从一个起点开始延伸。
+        </div>
+    </div>
+
+    <!-- 尾部 -->
+    <div class="footnote">
+        <hr>
+        <div>日常查询 · 对照 · 延伸阅读 · <a href="https://portal-imesports.com" style="background: transparent; border: none; padding: 0; color: #6b4c35;">im电竞</a></div>
+        <div style="margin-top: 0.4rem; opacity: 0.7;">从打开页面到形成自己的阅读节奏，只需几次随手点击。</div>
+    </div>
+
+</div>
+</body>
+</html>
